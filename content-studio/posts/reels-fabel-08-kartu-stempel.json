@@ -19,7 +19,7 @@
     "coverHi": "tanpa diskon",
     "beats": [
       {
-        "say": "Cara bikin pelanggan balik lagi, tanpa diskon. Cukup dua stempel. Gang sempit, tempat cuci motor Mas Eko. Tiap pelanggan dapat kartu: cuci delapan kali, gratis sekali. Tiga bulan kemudian, kartunya tercecer di jok motor. Masih kosong. Pelanggannya gak balik. Mas Eko ganti kartunya. Sekarang cuci sepuluh kali, gratis sekali. Tapi dua stempel pertama langsung dicap di depan pelanggan. \"Ini bonus, Bang.\" Yang harus dikumpulkan tetap delapan. Tapi kali ini, kartunya penuh.",
+        "say": "Cara bikin pelanggan balik lagi, tanpa diskon. Cukup dua stempel. Mas Eko punya tempat cuci motor di ujung gang. Pelanggannya lumayan, tapi kebanyakan cuma datang sekali. Dia bikin kartu: cuci delapan kali, gratis sekali. Sebulan kemudian, dia nemu kartunya di tong sampah depan. Masih kosong. Mas Eko gak nyerah. Kartunya dia ganti: cuci sepuluh kali, gratis sekali. Bedanya, tiap pelanggan baru langsung dia cap dua stempel. Sambil senyum, \"Ini bonus buat Abang.\" Hitungannya sama aja, tetap delapan kali. Tapi kali ini pelanggannya balik, dan kartunya penuh.",
         "txt": "Pelanggan balik lagi, *tanpa diskon.*",
         "shot": "anim",
         "dur": "",
@@ -28,7 +28,7 @@
         "contoh": ""
       },
       {
-        "say": "Di dunia bisnis, ini ada namanya. Endowed Progress Effect. Orang lebih semangat menyelesaikan sesuatu yang terasa sudah dimulai. Peneliti Joseph Nunes dan Xavier Drèze mengujinya di tempat cuci mobil. Kartu delapan stempel yang kosong, sembilan belas persen yang menyelesaikan. Kartu sepuluh stempel dengan dua stempel gratis, tiga puluh empat persen. Hampir dua kali lipat.",
+        "say": "Di dunia bisnis, ini ada namanya. Endowed Progress Effect. Kita lebih semangat menyelesaikan sesuatu yang rasanya sudah dimulai. Ini bukan teori di atas kertas. Dua peneliti, Joseph Nunes dan Xavier Drèze, pernah mengujinya persis seperti ini, di tempat cuci mobil. Kartu kosong, yang menyelesaikan cuma sembilan belas persen. Kartu yang dikasih dua stempel di awal, tiga puluh empat persen. Hampir dua kali lipat.",
         "txt": "19% → *34%*",
         "shot": "anim",
         "dur": "",
@@ -37,7 +37,7 @@
         "contoh": ""
       },
       {
-        "say": "Di bisnismu, banyak pelanggan beli sekali lalu hilang. Bukan karena gak suka. Tapi karena gak ada yang bikin mereka merasa sudah setengah jalan. Di bisnis yang saya dampingi, program loyalitas paling sering gagal bukan karena hadiahnya kecil, tapi karena garis startnya terasa terlalu jauh.",
+        "say": "Pelanggan yang beli sekali lalu hilang, sering bukan karena gak suka. Mereka cuma gak merasa punya alasan buat balik. Saya sering lihat ini di bisnis yang saya dampingi. Program membernya ada, hadiahnya bagus, tapi garis startnya kejauhan. Orang malas mulai dari nol.",
         "txt": "Bukan hadiahnya. *Garis startnya.*",
         "shot": "anim",
         "dur": "",
@@ -46,7 +46,7 @@
         "contoh": ""
       },
       {
-        "say": "Caranya tiga. Satu, kasih stempel pertama di pembelian pertama. Bukan diskon, tapi progres. Dua, tunjukkan sisanya, bukan totalnya. \"Tinggal tiga lagi\" terasa lebih dekat dari \"kumpulkan sepuluh\". Tiga, pakai juga di digital. Kirim pesan: \"Kamu sudah punya dua dari sepuluh poin.\" Dan tetap jujur. Progresnya harus nyata, bukan trik.",
+        "say": "Jadi, coba ini. Kasih stempel pertama di pembelian pertama. Bukan diskon, cuma tanda kalau mereka sudah mulai jalan. Lalu ingatkan sisanya, jangan totalnya. \"Tinggal tiga lagi, Kak\" kedengarannya jauh lebih dekat daripada \"kumpulkan sepuluh\". Gak punya kartu fisik? Bisa lewat chat. \"Kak, poinnya sudah dua dari sepuluh, ya.\" Asal progresnya beneran. Pelanggan bisa merasa kalau cuma dikerjain.",
         "txt": "Kasih *stempel pertama.*",
         "shot": "anim",
         "dur": "",
@@ -55,7 +55,7 @@
         "contoh": ""
       },
       {
-        "say": "Jadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu, biar pelanggannya balik lagi.",
+        "say": "Jadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu. Siapa tahu, pelanggan yang kemarin hilang, bisa balik lagi.",
         "txt": "Kosong, atau *sudah ada stempelnya?*",
         "shot": "anim",
         "dur": "",
@@ -78,6 +78,6 @@
     "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
     "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
   },
-  "script": "Cara bikin pelanggan balik lagi, tanpa diskon. Cukup dua stempel. Gang sempit, tempat cuci motor Mas Eko. Tiap pelanggan dapat kartu: cuci delapan kali, gratis sekali. Tiga bulan kemudian, kartunya tercecer di jok motor. Masih kosong. Pelanggannya gak balik. Mas Eko ganti kartunya. Sekarang cuci sepuluh kali, gratis sekali. Tapi dua stempel pertama langsung dicap di depan pelanggan. \"Ini bonus, Bang.\" Yang harus dikumpulkan tetap delapan. Tapi kali ini, kartunya penuh.\nDi dunia bisnis, ini ada namanya. Endowed Progress Effect. Orang lebih semangat menyelesaikan sesuatu yang terasa sudah dimulai. Peneliti Joseph Nunes dan Xavier Drèze mengujinya di tempat cuci mobil. Kartu delapan stempel yang kosong, sembilan belas persen yang menyelesaikan. Kartu sepuluh stempel dengan dua stempel gratis, tiga puluh empat persen. Hampir dua kali lipat.\nDi bisnismu, banyak pelanggan beli sekali lalu hilang. Bukan karena gak suka. Tapi karena gak ada yang bikin mereka merasa sudah setengah jalan. Di bisnis yang saya dampingi, program loyalitas paling sering gagal bukan karena hadiahnya kecil, tapi karena garis startnya terasa terlalu jauh.\nCaranya tiga. Satu, kasih stempel pertama di pembelian pertama. Bukan diskon, tapi progres. Dua, tunjukkan sisanya, bukan totalnya. \"Tinggal tiga lagi\" terasa lebih dekat dari \"kumpulkan sepuluh\". Tiga, pakai juga di digital. Kirim pesan: \"Kamu sudah punya dua dari sepuluh poin.\" Dan tetap jujur. Progresnya harus nyata, bukan trik.\nJadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu, biar pelanggannya balik lagi.",
+  "script": "Cara bikin pelanggan balik lagi, tanpa diskon. Cukup dua stempel. Mas Eko punya tempat cuci motor di ujung gang. Pelanggannya lumayan, tapi kebanyakan cuma datang sekali. Dia bikin kartu: cuci delapan kali, gratis sekali. Sebulan kemudian, dia nemu kartunya di tong sampah depan. Masih kosong. Mas Eko gak nyerah. Kartunya dia ganti: cuci sepuluh kali, gratis sekali. Bedanya, tiap pelanggan baru langsung dia cap dua stempel. Sambil senyum, \"Ini bonus buat Abang.\" Hitungannya sama aja, tetap delapan kali. Tapi kali ini pelanggannya balik, dan kartunya penuh.\nDi dunia bisnis, ini ada namanya. Endowed Progress Effect. Kita lebih semangat menyelesaikan sesuatu yang rasanya sudah dimulai. Ini bukan teori di atas kertas. Dua peneliti, Joseph Nunes dan Xavier Drèze, pernah mengujinya persis seperti ini, di tempat cuci mobil. Kartu kosong, yang menyelesaikan cuma sembilan belas persen. Kartu yang dikasih dua stempel di awal, tiga puluh empat persen. Hampir dua kali lipat.\nPelanggan yang beli sekali lalu hilang, sering bukan karena gak suka. Mereka cuma gak merasa punya alasan buat balik. Saya sering lihat ini di bisnis yang saya dampingi. Program membernya ada, hadiahnya bagus, tapi garis startnya kejauhan. Orang malas mulai dari nol.\nJadi, coba ini. Kasih stempel pertama di pembelian pertama. Bukan diskon, cuma tanda kalau mereka sudah mulai jalan. Lalu ingatkan sisanya, jangan totalnya. \"Tinggal tiga lagi, Kak\" kedengarannya jauh lebih dekat daripada \"kumpulkan sepuluh\". Gak punya kartu fisik? Bisa lewat chat. \"Kak, poinnya sudah dua dari sepuluh, ya.\" Asal progresnya beneran. Pelanggan bisa merasa kalau cuma dikerjain.\nJadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu. Siapa tahu, pelanggan yang kemarin hilang, bisa balik lagi.",
   "cta_keyword": ""
 }
