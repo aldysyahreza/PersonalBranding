@@ -1,0 +1,83 @@
+{
+  "id": "reels-fabel-08-kartu-stempel",
+  "title": "Fabel Bisnis #08: Kartu stempel cuci motor (Endowed Progress)",
+  "format": "reels",
+  "stage": "naskah",
+  "dx": 6,
+  "job": "Follow",
+  "pillar": "Koneksi + Trust (analogi kehidupan sehari-hari)",
+  "hue": "terracotta",
+  "series": "Fabel Bisnis",
+  "caption": "Pelanggan gak balik sering bukan karena hadiahnya kecil, tapi karena garis startnya terasa terlalu jauh; kirim ke orang yang ngurus promo di bisnismu, biar pelanggannya balik lagi.\n#TheBrandFixer #BrandingBisnis #PemilikBisnis",
+  "pinned": "Studi: Joseph C. Nunes & Xavier Drèze (2006), \"The Endowed Progress Effect\", Journal of Consumer Research. Kartu cuci mobil 8 stempel kosong: 19% selesai; kartu 10 stempel dengan 2 stempel gratis: 34% selesai, dan lebih cepat. Jumlah pembelian yang dibutuhkan sama-sama 8.",
+  "story": "Poll: Bisnismu punya program pelanggan setia? Kartu/stempel / Poin digital / Belum ada",
+  "reel": {
+    "v": 2,
+    "angle": "cermin",
+    "exec": "banding",
+    "coverH": "Kartu kosong",
+    "coverHi": "kartu penuh",
+    "beats": [
+      {
+        "say": "Gang sempit, tempat cuci motor Mas Eko. Tiap pelanggan dapat kartu: cuci delapan kali, gratis sekali. Tiga bulan kemudian, kartunya tercecer di jok motor. Masih kosong. Pelanggannya gak balik. Mas Eko ganti kartunya. Sekarang cuci sepuluh kali, gratis sekali. Tapi dua stempel pertama langsung dicap di depan pelanggan. \"Ini bonus, Bang.\" Yang harus dikumpulkan tetap delapan. Tapi kali ini, kartunya penuh.",
+        "txt": "Kartu kosong. *Kartu penuh.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "FABEL: cuci motor gang, kartu kosong tercecer -> kartu 10 dengan 2 stempel bonus -> penuh",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di dunia bisnis, ini ada namanya. Endowed Progress Effect. Orang lebih semangat menyelesaikan sesuatu yang terasa sudah dimulai. Peneliti Joseph Nunes dan Xavier Drèze mengujinya di tempat cuci mobil. Kartu delapan stempel yang kosong, sembilan belas persen yang menyelesaikan. Kartu sepuluh stempel dengan dua stempel gratis, tiga puluh empat persen. Hampir dua kali lipat.",
+        "txt": "19% → *34%*",
+        "shot": "anim",
+        "dur": "",
+        "case": "POROS + kartu tokoh Joseph Nunes (USC) & Xavier Drèze; data Nunes & Drèze 2006 JCR",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di bisnismu, banyak pelanggan beli sekali lalu hilang. Bukan karena gak suka. Tapi karena alasan untuk kembali terasa terlalu jauh. Di bisnis yang saya dampingi, program loyalitas paling sering gagal bukan karena hadiahnya kecil, tapi karena garis startnya terasa terlalu jauh.",
+        "txt": "Bukan hadiahnya. *Garis startnya.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PEMETAAN + KESAKSIAN (perlu konfirmasi Aldy)",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Caranya tiga. Satu, kasih stempel pertama di pembelian pertama. Bukan diskon, tapi progres. Dua, tunjukkan sisanya, bukan totalnya. \"Tinggal tiga lagi\" terasa lebih dekat dari \"kumpulkan sepuluh\". Tiga, pakai juga di digital. Kirim pesan: \"Kamu sudah punya dua dari sepuluh poin.\" Dan tetap jujur. Progresnya harus nyata, bukan trik.",
+        "txt": "Kasih *stempel pertama.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "SOLUSI 3 langkah",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu, biar pelanggannya balik lagi.",
+        "txt": "Kosong, atau *sudah ada stempelnya?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PENUTUP + CTA share",
+        "solusi": "",
+        "contoh": ""
+      }
+    ],
+    "prod": {},
+    "intro": {
+      "short": "Sebelumnya, kenalin. Saya Aldy Syahreza. Belasan tahun mendampingi lebih dari seratus brand lintas industri, membenahi bisnisnya secara tiga ratus enam puluh derajat, dari hulu sampai hilir.",
+      "pakai": "ucap-lengkap"
+    }
+  },
+  "sistem": {
+    "formula": "Tipe A: animasi penuh + voice over (Motion Kit Tinta & Kertas), TANPA talking head (keputusan Aldy 18 Nov, pengecualian aturan skill 'manusia di setiap reels' & 'motion <=30%')",
+    "tugas": "Share",
+    "set": "-",
+    "target_durasi": "±80 dtk (182 kata)",
+    "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
+    "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
+  },
+  "script": "Gang sempit, tempat cuci motor Mas Eko. Tiap pelanggan dapat kartu: cuci delapan kali, gratis sekali. Tiga bulan kemudian, kartunya tercecer di jok motor. Masih kosong. Pelanggannya gak balik. Mas Eko ganti kartunya. Sekarang cuci sepuluh kali, gratis sekali. Tapi dua stempel pertama langsung dicap di depan pelanggan. \"Ini bonus, Bang.\" Yang harus dikumpulkan tetap delapan. Tapi kali ini, kartunya penuh.\nDi dunia bisnis, ini ada namanya. Endowed Progress Effect. Orang lebih semangat menyelesaikan sesuatu yang terasa sudah dimulai. Peneliti Joseph Nunes dan Xavier Drèze mengujinya di tempat cuci mobil. Kartu delapan stempel yang kosong, sembilan belas persen yang menyelesaikan. Kartu sepuluh stempel dengan dua stempel gratis, tiga puluh empat persen. Hampir dua kali lipat.\nDi bisnismu, banyak pelanggan beli sekali lalu hilang. Bukan karena gak suka. Tapi karena alasan untuk kembali terasa terlalu jauh. Di bisnis yang saya dampingi, program loyalitas paling sering gagal bukan karena hadiahnya kecil, tapi karena garis startnya terasa terlalu jauh.\nCaranya tiga. Satu, kasih stempel pertama di pembelian pertama. Bukan diskon, tapi progres. Dua, tunjukkan sisanya, bukan totalnya. \"Tinggal tiga lagi\" terasa lebih dekat dari \"kumpulkan sepuluh\". Tiga, pakai juga di digital. Kirim pesan: \"Kamu sudah punya dua dari sepuluh poin.\" Dan tetap jujur. Progresnya harus nyata, bukan trik.\nJadi, kartu di bisnismu masih kosong, atau sudah ada stempel pertamanya? Kirim video ini ke orang yang ngurus promo di bisnismu, biar pelanggannya balik lagi.",
+  "cta_keyword": ""
+}
