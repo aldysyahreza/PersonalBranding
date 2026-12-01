@@ -21,6 +21,10 @@ for i in range(0, len(x) - W, W):
     if np.sqrt((s ** 2).mean()) < .05: continue
     S = np.abs(np.fft.rfft(s * np.hanning(W))) ** 2; f = np.fft.rfftfreq(W, 1 / sr); k = np.argmax(S * (f > 3000))
     if S[max(0, k - 3):k + 4].sum() / S.sum() > .5: burst.append(round(i / sr, 2))
+w10 = int(.05 * sr); env = [np.sqrt((x[i:i + w10] ** 2).mean()) for i in range(0, int(sr * 3), w10)]
+lead = next((i * .05 for i, v in enumerate(env) if v > 10 ** (-25 / 20)), 3.0)
+print('[3] awal bicara di %.2f dtk (maks 0,6; lebih = noise/dead air di awal, potong lewat VO_CUTS)' % lead)
+if lead > .6: ok = False
 pk = np.abs(x).max(); stuck = int((np.abs(x) > .999).sum())
 lu = subprocess.run(['ffmpeg', '-nostats', '-i', d + '/vo_clean.wav', '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
 I = [l for l in lu.splitlines() if l.strip().startswith('I:')][-1].split()[1]

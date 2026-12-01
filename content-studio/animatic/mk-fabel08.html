@@ -271,13 +271,13 @@ function CARD(L,x,y,o){o=o||{};var n=o.n||8,cols=o.cols||(n>8?5:4),W=o.w||520,id
 function BIN(L,x,y){var e=MK.el('div','left:'+x+'px;top:'+y+'px;width:260px;height:320px','<svg viewBox="0 0 260 320" width="260" height="320"><path d="M30 80 h200 l-20 230 h-160z" fill="#6B6560" stroke="#0F0E0C" stroke-width="6"/><rect x="16" y="56" width="228" height="30" rx="8" fill="#4a4540" stroke="#0F0E0C" stroke-width="6"/><path d="M80 120 v160 M130 120 v160 M180 120 v160" stroke="#4a4540" stroke-width="6"/></svg>',L.root);e.className='mk-a';return e}
 
 MK.run([
-{dur:6.08, dolly:0.020999999999999998, build:function(L){
+{dur:4.76, dolly:0.020999999999999998, build:function(L){
 CUCIAN(L);var dim=MK.el('div','left:0;top:0;width:1080px;height:1920px;background:rgba(15,14,12,.35)',' ',L.root);dim.className='mk-a';
 var bnh=MK.el('div','left:0;top:440px;width:1080px;height:140px;background:#7f8c92',' ',L.root);bnh.className='mk-a';HL(L,"Pelanggan balik lagi,<br><span style=\"color:#F0C77E\">tanpa diskon.</span>",0,{y:250,fs:84,c:'#F4EBD9'});
-CARD(L,230,660,{n:10,title:'Cuci 10x, gratis 1',w:620,fill:function(t){return t<5.22-.3?0:Math.min(2,(t-5.22+.3)*5)}});
+CARD(L,230,660,{n:10,title:'Cuci 10x, gratis 1',w:620,fill:function(t){return t<3.9-.3?0:Math.min(2,(t-3.9+.3)*5)}});
 var bk=MK.el('div','left:620px;top:600px;padding:10px 20px;background:#C8944A;border:4px solid #0F0E0C;border-radius:10px;font-size:34px;transform:rotate(8deg)','BONUS 2',L.root);bk.className='mk-a mk-fr';
-L.on(function(t){var k=MK.pr(t,5.22+.2,.2);bk.style.opacity=k;bk.style.transform='rotate(8deg) scale('+(1.4-.4*k)+')'});
-MK.Subtitle(L,[[0.36, "Cara"], [1.36, "bikin"], [1.97, "pelanggan"], [2.6, "*balik*"], [3.0, "*lagi*"], [3.9, "tanpa"], [4.2, "*diskon*"], [4.9, "Cukup"], [5.25, "dua"], [5.38, "*stempel*"]],{y:1420,color:"#FBF8F3",dark:true});
+L.on(function(t){var k=MK.pr(t,3.9+.2,.2);bk.style.opacity=k;bk.style.transform='rotate(8deg) scale('+(1.4-.4*k)+')'});
+MK.Subtitle(L,[[0.35, "Cara"], [0.66, "bikin"], [0.94, "pelanggan"], [1.47, "*balik*"], [1.84, "*lagi*"], [2.58, "tanpa"], [2.88, "*diskon*"], [3.58, "Cukup"], [3.93, "dua"], [4.06, "*stempel*"]],{y:1420,color:"#FBF8F3",dark:true});
 }},
 {dur:6.41, tr:'fade', dolly:0.020999999999999998, build:function(L){
 CUCIAN(L);SCOOT(L,330,960,1.1,'#B84A2E');var e=FIG(L,'e1',100,860,190,false);SPRAY(L,250,980);

@@ -275,7 +275,7 @@ Dasar: 3 sampel tulisan Aldy (voice/sampel-aldy.md). Tingkat disetujui Aldy: "pe
    (vo_prep otomatis decode Opus dengan libopus + headroom -6 dB; JANGAN pernah decode .ogg WhatsApp dengan decoder bawaan ffmpeg).
    Cek out/reelNN/laporan.txt: setiap kalimat naskah muncul sekali, urut, tanpa sisa take.
 4. Jeda khusus hanya bila Aldy minta: `python3 tools/vo_jeda.py out/reelNN "Kata." 1.0`. Bawaan sejak Fabel #04: TANPA jeda 1 dtk di poros.
-5. GERBANG MUTU: `python3 tools/vo_cek.py vo/voNN_raw.ogg out/reelNN` harus **LULUS** (0 lonjakan nada, 0 sampel mentok, puncak ≤ -1 dBFS). Gagal = jangan render.
+5. GERBANG MUTU: `python3 tools/vo_cek.py vo/voNN_raw.ogg out/reelNN` harus **LULUS** (0 lonjakan nada, 0 sampel mentok, puncak ≤ -1 dBFS, suara mulai ≤ 0,6 dtk — Aldy 1 Des: tanpa noise/dead air di awal; potong klik/desis sebelum kata pertama lewat VO_CUTS 0.0-x). Gagal = jangan render.
 6. Kirim `vo_cek.m4a` (aac 192k dari vo_clean.wav) ke Aldy bila ada pemotongan, sebelum visual dikerjakan.
 7. Render: `MK_MOOD=dark python3 animatic/build_mk.py out/reelNN mk-xxx.html` (mix: kompresor lembut → ukur → gain → alimiter lambat, -16 LUFS). Cek mp4 akhir: -16 ±0,5 LUFS.
 
