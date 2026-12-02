@@ -1,0 +1,83 @@
+{
+  "id": "reels-fabel-09-kopi-ukuran-sedang",
+  "title": "Fabel Bisnis #09: Kopi ukuran sedang (Decoy Effect)",
+  "format": "reels",
+  "stage": "naskah",
+  "dx": 6,
+  "job": "Follow",
+  "pillar": "Koneksi + Trust (analogi kehidupan sehari-hari)",
+  "hue": "terracotta",
+  "series": "Fabel Bisnis",
+  "caption": "Paket terbaikmu sepi sering bukan karena kemahalan, tapi karena gak ada pembandingnya; kirim ke orang yang nyusun harga di bisnismu, biar paket terbaikmu gak sepi lagi.\n#TheBrandFixer #BrandingBisnis #PemilikBisnis",
+  "pinned": "Teori: Decoy / asymmetric dominance effect, Huber, Payne & Puto (1982), Journal of Consumer Research. Contoh langganan majalah (web $59, cetak $125, cetak+web $125: 84% pilih cetak+web; tanpa opsi cetak saja: 32%) adalah demo kelas yang dipopulerkan Dan Ariely di Predictably Irrational (2008), bukan studi terbitan; dipakai sebagai ilustrasi.",
+  "story": "Poll: Di bisnismu, paket mana yang paling laku? Yang paling murah / Yang tengah / Yang paling lengkap",
+  "reel": {
+    "v": 2,
+    "angle": "cermin",
+    "exec": "banding",
+    "coverH": "Pilih paket lebih besar",
+    "coverHi": "tanpa maksa",
+    "beats": [
+      {
+        "say": "Cara bikin pembeli pilih paket yang lebih besar, tanpa maksa. Cukup tambah satu pilihan. Bu Rini jualan kopi susu di depan kantor kelurahan. Menunya dua: kecil lima belas ribu, besar dua puluh lima ribu. Hampir semua orang pilih yang kecil. \"Yang besar kemahalan, Bu.\" Bu Rini gak turunin harga. Dia cuma nambah satu ukuran: sedang, dua puluh dua ribu. Besoknya, pembeli lihat menu, mikir sebentar, terus bilang, \"Beda tiga ribu doang, mending yang besar.\" Gelas besarnya laku.",
+        "txt": "Pilih paket lebih besar, *tanpa maksa.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "TEACH HOOK + FABEL warung kopi Bu Rini: menu 2 ukuran -> tambah sedang 22rb -> pembeli pilih besar",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di dunia bisnis, ini ada namanya. Decoy Effect. Efek umpan. Joel Huber dan rekannya menunjukkan ini tahun sembilan belas delapan puluh dua. Pilihan yang sedikit lebih buruk bikin pilihan di sebelahnya kelihatan jauh lebih masuk akal. Dalam satu uji populer soal langganan majalah, paket lengkap dipilih delapan puluh empat persen orang saat ada umpannya. Umpannya dihapus, tinggal tiga puluh dua persen.",
+        "txt": "84% → *32%*",
+        "shot": "anim",
+        "dur": "",
+        "case": "POROS + kartu tokoh Joel Huber (Duke); contoh langganan majalah (demo kelas, sumber di pinned)",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di bisnismu, ini kejadian di daftar paket. Paket hemat dan paket lengkap, tapi pembeli selalu ambil yang hemat. Bukan karena paket lengkapmu jelek. Mereka cuma gak punya pembanding. Saya sering lihat ini di bisnis yang saya dampingi. Paket terbaiknya sepi, padahal isinya paling worth it.",
+        "txt": "Bukan jelek. *Gak ada pembandingnya.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PEMETAAN + KESAKSIAN (perlu konfirmasi Aldy)",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, coba ini. Tentukan dulu paket yang paling mau kamu jual. Lalu taruh satu pilihan di dekatnya: harganya hampir sama, tapi isinya sedikit lebih sedikit. Pembeli akan bandingkan sendiri, dan merasa pintar waktu memilih paket utamamu. Asal paket utamanya memang paling menguntungkan buat pembeli. Kalau cuma akal-akalan, mereka gak akan balik.",
+        "txt": "Kasih *pembanding.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "SOLUSI",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, menu di bisnismu sudah punya ukuran sedangnya? Kirim video ini ke orang yang nyusun harga di bisnismu, biar paket terbaikmu gak sepi lagi.",
+        "txt": "Sudah punya *ukuran sedangnya?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PENUTUP + CTA share",
+        "solusi": "",
+        "contoh": ""
+      }
+    ],
+    "prod": {},
+    "intro": {
+      "short": "Sebelumnya, kenalin. Saya Aldy Syahreza. Belasan tahun mendampingi lebih dari seratus brand lintas industri, membenahi bisnisnya secara tiga ratus enam puluh derajat, dari hulu sampai hilir.",
+      "pakai": "ucap-lengkap"
+    }
+  },
+  "sistem": {
+    "formula": "Tipe A: animasi penuh + voice over (Motion Kit Tinta & Kertas), TANPA talking head (keputusan Aldy 18 Nov, pengecualian aturan skill 'manusia di setiap reels' & 'motion <=30%')",
+    "tugas": "Share",
+    "set": "-",
+    "target_durasi": "±80 dtk (182 kata)",
+    "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
+    "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
+  },
+  "script": "Cara bikin pembeli pilih paket yang lebih besar, tanpa maksa. Cukup tambah satu pilihan. Bu Rini jualan kopi susu di depan kantor kelurahan. Menunya dua: kecil lima belas ribu, besar dua puluh lima ribu. Hampir semua orang pilih yang kecil. \"Yang besar kemahalan, Bu.\" Bu Rini gak turunin harga. Dia cuma nambah satu ukuran: sedang, dua puluh dua ribu. Besoknya, pembeli lihat menu, mikir sebentar, terus bilang, \"Beda tiga ribu doang, mending yang besar.\" Gelas besarnya laku.\nDi dunia bisnis, ini ada namanya. Decoy Effect. Efek umpan. Joel Huber dan rekannya menunjukkan ini tahun sembilan belas delapan puluh dua. Pilihan yang sedikit lebih buruk bikin pilihan di sebelahnya kelihatan jauh lebih masuk akal. Dalam satu uji populer soal langganan majalah, paket lengkap dipilih delapan puluh empat persen orang saat ada umpannya. Umpannya dihapus, tinggal tiga puluh dua persen.\nDi bisnismu, ini kejadian di daftar paket. Paket hemat dan paket lengkap, tapi pembeli selalu ambil yang hemat. Bukan karena paket lengkapmu jelek. Mereka cuma gak punya pembanding. Saya sering lihat ini di bisnis yang saya dampingi. Paket terbaiknya sepi, padahal isinya paling worth it.\nJadi, coba ini. Tentukan dulu paket yang paling mau kamu jual. Lalu taruh satu pilihan di dekatnya: harganya hampir sama, tapi isinya sedikit lebih sedikit. Pembeli akan bandingkan sendiri, dan merasa pintar waktu memilih paket utamamu. Asal paket utamanya memang paling menguntungkan buat pembeli. Kalau cuma akal-akalan, mereka gak akan balik.\nJadi, menu di bisnismu sudah punya ukuran sedangnya? Kirim video ini ke orang yang nyusun harga di bisnismu, biar paket terbaikmu gak sepi lagi.",
+  "cta_keyword": ""
+}
