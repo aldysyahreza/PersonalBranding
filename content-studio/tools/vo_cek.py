@@ -18,7 +18,7 @@ w = wave.open(d + '/vo_clean.wav'); sr = w.getframerate(); x = np.frombuffer(w.r
 W = int(.05 * sr); burst = []
 for i in range(0, len(x) - W, W):
     s = x[i:i + W]
-    if np.sqrt((s ** 2).mean()) < .05: continue
+    if np.sqrt((s ** 2).mean()) < .18: continue  # lonjakan decoder ~ -2 dB; huruf desis (s, sy) ~ -20 dB tidak dihitung
     S = np.abs(np.fft.rfft(s * np.hanning(W))) ** 2; f = np.fft.rfftfreq(W, 1 / sr); k = np.argmax(S * (f > 3000))
     if S[max(0, k - 3):k + 4].sum() / S.sum() > .5: burst.append(round(i / sr, 2))
 w10 = int(.05 * sr); env = [np.sqrt((x[i:i + w10] ** 2).mean()) for i in range(0, int(sr * 3), w10)]
