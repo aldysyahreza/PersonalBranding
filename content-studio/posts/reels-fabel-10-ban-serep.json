@@ -1,0 +1,83 @@
+{
+  "id": "reels-fabel-10-ban-serep",
+  "title": "Fabel Bisnis #10: Ban serep (single point of failure)",
+  "format": "reels",
+  "stage": "naskah",
+  "dx": 6,
+  "job": "Follow",
+  "pillar": "Koneksi + Trust (analogi kehidupan sehari-hari)",
+  "hue": "terracotta",
+  "series": "Fabel Bisnis",
+  "caption": "Bisnis yang cuma jalan kalau owner ada itu kaya mobil yang ban serepnya kempes; kirim ke partner bisnismu, kalian bisa cek ban serepnya sama-sama.\n#TheBrandFixer #BrandingBisnis #PemilikBisnis",
+  "pinned": "Konsep: single point of failure (rekayasa keandalan) dan redundansi pada pesawat. Di bisnis dikenal juga sebagai key-person risk: ketergantungan pada satu orang kunci. Tes praktis: tulis 3 hal yang berhenti saat owner tidak ada, siapkan orang kedua + catatan langkah + akses, lalu uji dengan libur 2 hari.",
+  "story": "Poll: Kalau kamu sakit 2 minggu, bisnismu... Tetap jalan / Jalan tapi tersendat / Berhenti total",
+  "reel": {
+    "v": 2,
+    "angle": "cermin",
+    "exec": "banding",
+    "coverH": "Ban serepmu kempes?",
+    "coverHi": "atau cuma punya kamu",
+    "beats": [
+      {
+        "say": "Cara biar bisnismu tetap jalan, waktu kamu gak bisa datang. Malam takbiran, Pak Budi nyetir mudik lewat tol. Istri dan dua anaknya tidur di belakang. Tiba-tiba, ban kiri belakang pecah. Pak Budi tenang. \"Santai, ada ban serep.\" Bagasi dibuka. Ban serepnya kempes. Sudah dua tahun gak pernah dicek. Malam itu mereka nunggu derek tiga jam di bahu jalan.",
+        "txt": "Bisnismu tetap jalan, *waktu kamu gak bisa datang.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "TEACH HOOK + FABEL mudik malam takbiran, ban pecah, ban serep kempes, menunggu derek",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di dunia bisnis, ini ada namanya. Single point of failure. Satu titik yang kalau gagal, semuanya ikut berhenti. Pesawat dibuat dengan sistem cadangan, karena insinyurnya tahu: yang paling berbahaya bukan masalahnya, tapi kalau gak ada gantinya.",
+        "txt": "Single point *of failure*",
+        "shot": "anim",
+        "dur": "",
+        "case": "POROS: satu titik gagal; pesawat dengan sistem cadangan",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner sakit seminggu, pesanan ikut sakit. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?",
+        "txt": "Kalau kamu sakit dua minggu, *apa yang berhenti?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PEMETAAN + KESAKSIAN",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, coba ini. Tulis tiga hal yang langsung macet kalau kamu gak ada. Untuk tiap hal, siapkan ban serepnya: satu orang yang tahu caranya, catatan langkahnya, dan akses yang dititipkan dengan aman. Lalu cek, sebelum kamu benar-benar butuh. Ambil libur dua hari, jangan pegang HP, dan lihat apa yang tersendat. Itu ban serep yang masih kempes.",
+        "txt": "Cek ban serepmu, *sebelum butuh.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "SOLUSI: 3 hal macet -> orang kedua + catatan + akses -> tes libur 2 hari",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
+        "txt": "Punya ban serep, *atau cuma punya kamu?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PENUTUP + CTA share",
+        "solusi": "",
+        "contoh": ""
+      }
+    ],
+    "prod": {},
+    "intro": {
+      "short": "Sebelumnya, kenalin. Saya Aldy Syahreza. Belasan tahun mendampingi lebih dari seratus brand lintas industri, membenahi bisnisnya secara tiga ratus enam puluh derajat, dari hulu sampai hilir.",
+      "pakai": "ucap-lengkap"
+    }
+  },
+  "sistem": {
+    "formula": "Tipe A: animasi penuh + voice over (Motion Kit Tinta & Kertas), TANPA talking head (keputusan Aldy 18 Nov, pengecualian aturan skill 'manusia di setiap reels' & 'motion <=30%')",
+    "tugas": "Share",
+    "set": "-",
+    "target_durasi": "±80 dtk (182 kata)",
+    "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
+    "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
+  },
+  "script": "Cara biar bisnismu tetap jalan, waktu kamu gak bisa datang. Malam takbiran, Pak Budi nyetir mudik lewat tol. Istri dan dua anaknya tidur di belakang. Tiba-tiba, ban kiri belakang pecah. Pak Budi tenang. \"Santai, ada ban serep.\" Bagasi dibuka. Ban serepnya kempes. Sudah dua tahun gak pernah dicek. Malam itu mereka nunggu derek tiga jam di bahu jalan.\nDi dunia bisnis, ini ada namanya. Single point of failure. Satu titik yang kalau gagal, semuanya ikut berhenti. Pesawat dibuat dengan sistem cadangan, karena insinyurnya tahu: yang paling berbahaya bukan masalahnya, tapi kalau gak ada gantinya.\nDi banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner sakit seminggu, pesanan ikut sakit. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?\nJadi, coba ini. Tulis tiga hal yang langsung macet kalau kamu gak ada. Untuk tiap hal, siapkan ban serepnya: satu orang yang tahu caranya, catatan langkahnya, dan akses yang dititipkan dengan aman. Lalu cek, sebelum kamu benar-benar butuh. Ambil libur dua hari, jangan pegang HP, dan lihat apa yang tersendat. Itu ban serep yang masih kempes.\nJadi, bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
+  "cta_keyword": ""
+}
