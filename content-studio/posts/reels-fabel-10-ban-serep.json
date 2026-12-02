@@ -37,7 +37,7 @@
         "contoh": ""
       },
       {
-        "say": "Di banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner sakit seminggu, pesanan ikut sakit. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?",
+        "say": "Di banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner tumbang seminggu, pesanan ikut tumbang. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?",
         "txt": "Kalau kamu sakit dua minggu, *apa yang berhenti?*",
         "shot": "anim",
         "dur": "",
@@ -55,7 +55,7 @@
         "contoh": ""
       },
       {
-        "say": "Jadi, bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
+        "say": "Sekarang jujur. Bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
         "txt": "Punya ban serep, *atau cuma punya kamu?*",
         "shot": "anim",
         "dur": "",
@@ -78,6 +78,6 @@
     "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
     "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
   },
-  "script": "Cara biar bisnismu tetap jalan, waktu kamu gak bisa datang. Malam takbiran, Pak Budi nyetir mudik lewat tol. Istri dan dua anaknya tidur di belakang. Tiba-tiba, ban kiri belakang pecah. Pak Budi tenang. \"Santai, ada ban serep.\" Bagasi dibuka. Ban serepnya kempes. Sudah dua tahun gak pernah dicek. Malam itu mereka nunggu derek tiga jam di bahu jalan.\nDi dunia bisnis, ini ada namanya. Single point of failure. Satu titik yang kalau gagal, semuanya ikut berhenti. Pesawat dibuat dengan sistem cadangan, karena insinyurnya tahu: yang paling berbahaya bukan masalahnya, tapi kalau gak ada gantinya.\nDi banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner sakit seminggu, pesanan ikut sakit. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?\nJadi, coba ini. Tulis tiga hal yang langsung macet kalau kamu gak ada. Untuk tiap hal, siapkan ban serepnya: satu orang yang tahu caranya, catatan langkahnya, dan akses yang dititipkan dengan aman. Lalu cek, sebelum kamu benar-benar butuh. Ambil libur dua hari, jangan pegang HP, dan lihat apa yang tersendat. Itu ban serep yang masih kempes.\nJadi, bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
+  "script": "Cara biar bisnismu tetap jalan, waktu kamu gak bisa datang. Malam takbiran, Pak Budi nyetir mudik lewat tol. Istri dan dua anaknya tidur di belakang. Tiba-tiba, ban kiri belakang pecah. Pak Budi tenang. \"Santai, ada ban serep.\" Bagasi dibuka. Ban serepnya kempes. Sudah dua tahun gak pernah dicek. Malam itu mereka nunggu derek tiga jam di bahu jalan.\nDi dunia bisnis, ini ada namanya. Single point of failure. Satu titik yang kalau gagal, semuanya ikut berhenti. Pesawat dibuat dengan sistem cadangan, karena insinyurnya tahu: yang paling berbahaya bukan masalahnya, tapi kalau gak ada gantinya.\nDi banyak bisnis, titik itu adalah owner-nya sendiri. Password marketplace cuma ada di HP owner. Transfer ke supplier harus nunggu owner. Resep andalan cuma owner yang tahu. Owner tumbang seminggu, pesanan ikut tumbang. Di bisnis yang saya dampingi, ada satu pertanyaan yang hampir selalu bikin owner diam: kalau kamu sakit dua minggu, apa yang berhenti?\nJadi, coba ini. Tulis tiga hal yang langsung macet kalau kamu gak ada. Untuk tiap hal, siapkan ban serepnya: satu orang yang tahu caranya, catatan langkahnya, dan akses yang dititipkan dengan aman. Lalu cek, sebelum kamu benar-benar butuh. Ambil libur dua hari, jangan pegang HP, dan lihat apa yang tersendat. Itu ban serep yang masih kempes.\nSekarang jujur. Bisnismu punya ban serep, atau cuma punya kamu? Kirim video ini ke partner bisnismu. Kalian bisa cek ban serepnya sama-sama.",
   "cta_keyword": ""
 }
