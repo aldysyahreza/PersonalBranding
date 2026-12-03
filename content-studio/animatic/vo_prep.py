@@ -237,7 +237,11 @@ def main(src, script, outdir, take='auto'):
         # rekaman sudah bersih (mis. voice note HP): peredam bising justru menimbulkan suara "robot" (terukur: jarak spektrum 10 dB dari asli
         # dan HF kasar), jadi dilewati. Hanya filter dasar + kompresi lembut.
         dn_name = 'tidak dipakai (rekaman bersih, lantai %.0f dB, selisih ucapan-bising %.0f dB)' % (lantai, snr)
-        chain = ','.join(['highpass=f=70', 'lowpass=f=15000',
+        # 3 Des 2026 (Aldy: "suara lebih clear jernih"): voice note WhatsApp ~17 kbps terlalu berat di 250-500 Hz
+        # (25 dB di atas 2-4 kHz). EQ penjernih: kurangi dengung, naikkan rentang kejelasan kata. VO_FLAT=1 untuk mematikan.
+        clar = [] if os.environ.get('VO_FLAT') else ['highpass=f=90', 'equalizer=f=250:t=q:w=1:g=-4', 'equalizer=f=450:t=q:w=1:g=-2',
+                                                     'equalizer=f=3000:t=q:w=1:g=5', 'equalizer=f=5500:t=q:w=1:g=3']
+        chain = ','.join(['highpass=f=70', 'lowpass=f=15000'] + clar + [
                           'acompressor=threshold=-24dB:ratio=2:attack=15:release=160:makeup=1', 'acompressor=threshold=-12dB:ratio=3:attack=10:release=120:knee=6:makeup=1', 'loudnorm=I=-17:TP=-3:LRA=11'])
     else:
         dn, dn_name = denoise_filter(); dn_name += ' (lantai bising %.0f dB)' % lantai
