@@ -19,7 +19,7 @@
     "coverHi": "tanpa bikin pelanggan kabur",
     "beats": [
       {
-        "say": "Mau tau gak, cara naikin harga tanpa bikin pelanggan kabur? Bu Sari udah lima tahun jualan nasi uduk di depan kompleks, harganya dua belas ribu terus. Awal Januari, harga beras di pasar naik. Malamnya dia tulis di kertas, tempel di gerobak: \"Mulai besok lima belas ribu.\" Besok paginya antrean tinggal separuh. Ibu-ibu yang biasa nongkrong malah bisik-bisik, \"Kok tiba-tiba mahal sih.\" Seminggu kemudian Bu Sari ganti kertasnya. Kali ini dia nulis kalau beras sekarang naik tiga ribu sekilo, lauknya tetap telur sama orek, porsinya gak dikurangin, dan dia makasih banget udah ditemenin lima tahun. Pelan-pelan yang beli balik lagi. Ada bapak-bapak yang nyeletuk, \"Ya wajar lah, Bu, semua juga naik.\" Padahal harganya sama-sama lima belas ribu.",
+        "say": "Mau tau gak, cara naikin harga tanpa bikin pelanggan kabur? Saya ceritain dulu, ya. Bu Sari udah lima tahun jualan nasi uduk di depan kompleks, harganya dua belas ribu terus. Awal Januari, harga beras di pasar naik. Dia tempel kertas di gerobak: \"Mulai besok lima belas ribu.\" Besoknya antrean tinggal separuh. Seminggu kemudian kertasnya dia ganti, isinya beras naik tiga ribu sekilo, porsi sama lauknya gak dikurangin, plus makasih udah langganan lima tahun. Pelan-pelan yang beli balik lagi. Harganya padahal sama-sama lima belas ribu.",
         "txt": "Mau tau gak, naikin harga *tanpa bikin pelanggan kabur?*",
         "shot": "anim",
         "dur": "",
@@ -28,7 +28,7 @@
         "contoh": ""
       },
       {
-        "say": "Di dunia bisnis ini ada namanya, The Because Effect. Ellen Langer, psikolog dari Harvard, pernah ngetes ini di antrean mesin fotokopi. Kalau yang diminta kecil, cukup bilang \"karena\" aja orang udah mau ngalah, apa pun alasannya. Begitu permintaannya gede, alasan asal-asalan langsung mental. Orang cuma luluh sama alasan yang beneran. Naikin harga itu permintaan yang gede.",
+        "say": "Kenapa bisa gitu? Di dunia bisnis ini ada namanya, The Because Effect. Ellen Langer, psikolog dari Harvard, pernah ngetes orang yang mau nyelak antrean mesin fotokopi. Waktu yang mau difotokopi cuma lima lembar, orang yang ngizinin naik dari enam puluh persen jadi sembilan puluh empat persen, cuma karena dikasih alasan. Tapi begitu yang diminta dua puluh lembar, alasan asal-asalan gak ngaruh sama sekali. Orang baru mau ngalah kalau alasannya masuk akal. Nah, naikin harga itu masuk kategori yang dua puluh lembar.",
         "txt": "Naik harga itu *permintaan besar.*",
         "shot": "anim",
         "dur": "",
@@ -37,7 +37,7 @@
         "contoh": ""
       },
       {
-        "say": "Banyak owner naikin harga diam-diam. Atau nulis \"karena kenaikan biaya\", udah gitu doang. Pembeli kan gak tahu biaya yang mana. Di bisnis yang saya dampingi, pelanggan yang pergi jarang ribut soal angkanya. Mereka kesel karena ngerasa gak diajak ngomong.",
+        "say": "Makanya di bisnis yang saya dampingi, saya selalu minta owner jangan cuma nulis \"karena kenaikan biaya\", karena kalimat itu gak jelasin apa-apa ke pembeli.",
         "txt": "Bukan angkanya. *Gak diajak bicara.*",
         "shot": "anim",
         "dur": "",
@@ -46,7 +46,7 @@
         "contoh": ""
       },
       {
-        "say": "Jadi sebelum naikin harga, tulis dulu kalimatnya. Sebut alasannya sejelas Bu Sari, misalnya ongkos kirim dari supplier naik dua ribu per paket. Kasih tahu juga apa yang tetap sama, biar mereka tenang gak ada yang dikurangin. Terus kabarin seminggu sebelumnya. Jangan sampai mereka baru tahu pas lagi bayar di kasir.",
+        "say": "Mau naikin harga bulan depan? Susun pengumumannya kayak gini. Mulai dari alasannya, sejelas mungkin, misalnya ongkos kirim dari supplier naik dua ribu per paket. Abis itu bilang apa yang gak berubah, biar mereka tenang. Terus kabarin seminggu sebelum berlaku, jadi mereka punya waktu buat nerima, bukan kaget pas bayar di kasir.",
         "txt": "Alasan nyata. Yang tetap sama. *Kabari duluan.*",
         "shot": "anim",
         "dur": "",
@@ -55,11 +55,11 @@
         "contoh": ""
       },
       {
-        "say": "Kalau bulan depan harga di tempatmu naik, kertas mana yang mau kamu tempel? Kirim video ini ke yang biasa bikin pengumuman di bisnismu.",
+        "say": "Kirim video ini ke yang biasa bikin pengumuman di bisnismu, biar dia tahu cara nulisnya.",
         "txt": "Kertas mana *yang mau kamu tempel?*",
         "shot": "anim",
         "dur": "",
-        "case": "PENUTUP simbol kertas + CTA share",
+        "case": "PENUTUP + CTA share",
         "solusi": "",
         "contoh": ""
       }
@@ -78,6 +78,6 @@
     "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
     "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
   },
-  "script": "Mau tau gak, cara naikin harga tanpa bikin pelanggan kabur? Bu Sari udah lima tahun jualan nasi uduk di depan kompleks, harganya dua belas ribu terus. Awal Januari, harga beras di pasar naik. Malamnya dia tulis di kertas, tempel di gerobak: \"Mulai besok lima belas ribu.\" Besok paginya antrean tinggal separuh. Ibu-ibu yang biasa nongkrong malah bisik-bisik, \"Kok tiba-tiba mahal sih.\" Seminggu kemudian Bu Sari ganti kertasnya. Kali ini dia nulis kalau beras sekarang naik tiga ribu sekilo, lauknya tetap telur sama orek, porsinya gak dikurangin, dan dia makasih banget udah ditemenin lima tahun. Pelan-pelan yang beli balik lagi. Ada bapak-bapak yang nyeletuk, \"Ya wajar lah, Bu, semua juga naik.\" Padahal harganya sama-sama lima belas ribu.\nDi dunia bisnis ini ada namanya, The Because Effect. Ellen Langer, psikolog dari Harvard, pernah ngetes ini di antrean mesin fotokopi. Kalau yang diminta kecil, cukup bilang \"karena\" aja orang udah mau ngalah, apa pun alasannya. Begitu permintaannya gede, alasan asal-asalan langsung mental. Orang cuma luluh sama alasan yang beneran. Naikin harga itu permintaan yang gede.\nBanyak owner naikin harga diam-diam. Atau nulis \"karena kenaikan biaya\", udah gitu doang. Pembeli kan gak tahu biaya yang mana. Di bisnis yang saya dampingi, pelanggan yang pergi jarang ribut soal angkanya. Mereka kesel karena ngerasa gak diajak ngomong.\nJadi sebelum naikin harga, tulis dulu kalimatnya. Sebut alasannya sejelas Bu Sari, misalnya ongkos kirim dari supplier naik dua ribu per paket. Kasih tahu juga apa yang tetap sama, biar mereka tenang gak ada yang dikurangin. Terus kabarin seminggu sebelumnya. Jangan sampai mereka baru tahu pas lagi bayar di kasir.\nKalau bulan depan harga di tempatmu naik, kertas mana yang mau kamu tempel? Kirim video ini ke yang biasa bikin pengumuman di bisnismu.",
+  "script": "Mau tau gak, cara naikin harga tanpa bikin pelanggan kabur? Saya ceritain dulu, ya. Bu Sari udah lima tahun jualan nasi uduk di depan kompleks, harganya dua belas ribu terus. Awal Januari, harga beras di pasar naik. Dia tempel kertas di gerobak: \"Mulai besok lima belas ribu.\" Besoknya antrean tinggal separuh. Seminggu kemudian kertasnya dia ganti, isinya beras naik tiga ribu sekilo, porsi sama lauknya gak dikurangin, plus makasih udah langganan lima tahun. Pelan-pelan yang beli balik lagi. Harganya padahal sama-sama lima belas ribu.\nKenapa bisa gitu? Di dunia bisnis ini ada namanya, The Because Effect. Ellen Langer, psikolog dari Harvard, pernah ngetes orang yang mau nyelak antrean mesin fotokopi. Waktu yang mau difotokopi cuma lima lembar, orang yang ngizinin naik dari enam puluh persen jadi sembilan puluh empat persen, cuma karena dikasih alasan. Tapi begitu yang diminta dua puluh lembar, alasan asal-asalan gak ngaruh sama sekali. Orang baru mau ngalah kalau alasannya masuk akal. Nah, naikin harga itu masuk kategori yang dua puluh lembar.\nMakanya di bisnis yang saya dampingi, saya selalu minta owner jangan cuma nulis \"karena kenaikan biaya\", karena kalimat itu gak jelasin apa-apa ke pembeli.\nMau naikin harga bulan depan? Susun pengumumannya kayak gini. Mulai dari alasannya, sejelas mungkin, misalnya ongkos kirim dari supplier naik dua ribu per paket. Abis itu bilang apa yang gak berubah, biar mereka tenang. Terus kabarin seminggu sebelum berlaku, jadi mereka punya waktu buat nerima, bukan kaget pas bayar di kasir.\nKirim video ini ke yang biasa bikin pengumuman di bisnismu, biar dia tahu cara nulisnya.",
   "cta_keyword": ""
 }
