@@ -1,0 +1,83 @@
+{
+  "id": "reels-fabel-12-harga-naik",
+  "title": "Fabel Bisnis #12: Harga naik di Januari (Because Effect)",
+  "format": "reels",
+  "stage": "naskah",
+  "dx": 6,
+  "job": "Follow",
+  "pillar": "Koneksi + Trust (analogi kehidupan sehari-hari)",
+  "hue": "terracotta",
+  "series": "Fabel Bisnis",
+  "caption": "Pelanggan jarang pergi karena angkanya naik, lebih sering karena gak dikasih alasan; kirim ke orang yang biasa nulis pengumuman di bisnismu, biar kabar naik harganya diterima dengan baik.\n#TheBrandFixer #BrandingBisnis #PemilikBisnis",
+  "pinned": "Studi: Langer, Blank & Chanowitz (1978), Journal of Personality and Social Psychology, antrean mesin fotokopi. Permintaan kecil (5 halaman): tanpa alasan 60% mengizinkan, alasan kosong (\"karena saya harus fotokopi\") 93%, alasan nyata 94%. Permintaan besar (20 halaman): tanpa alasan 24%, alasan kosong 24%, alasan nyata 42%.",
+  "story": "Poll: Kamu berencana naikin harga tahun ini? Iya, bulan depan / Iya, nanti / Belum / Gak berani",
+  "reel": {
+    "v": 2,
+    "angle": "cermin",
+    "exec": "banding",
+    "coverH": "Naikin harga",
+    "coverHi": "tanpa bikin pelanggan kabur",
+    "beats": [
+      {
+        "say": "Cara naikin harga, tanpa bikin pelanggan kabur. Bu Sari jualan nasi uduk di depan kompleks. Sudah lima tahun, harganya dua belas ribu. Awal tahun, harga beras naik. Bu Sari nempel kertas di gerobak: \"Mulai besok, harga lima belas ribu.\" Besoknya, antrean berkurang. Ada yang bisik-bisik, \"Mahal amat sekarang.\" Seminggu kemudian, Bu Sari ganti kertasnya. \"Harga beras naik tiga ribu sekilo. Porsi dan lauk tetap sama. Terima kasih sudah langganan lima tahun.\" Pelanggannya balik. Ada yang malah bilang, \"Wajar, Bu. Semua juga naik.\" Harganya sama. Yang beda, alasannya.",
+        "txt": "Naikin harga, *tanpa bikin pelanggan kabur.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "TEACH HOOK + FABEL Bu Sari nasi uduk: kertas \"harga naik\" -> sepi; kertas dengan alasan + yang tetap sama -> balik",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di dunia bisnis, ini ada namanya. The Because Effect. Ellen Langer, psikolog Harvard, mengujinya di antrean mesin fotokopi. Untuk permintaan kecil, kata \"karena\" saja sudah cukup. Tapi untuk permintaan besar, alasan asal-asalan gak membantu sama sekali. Yang berhasil cuma alasan yang nyata. Dan naik harga itu permintaan besar.",
+        "txt": "Naik harga itu *permintaan besar.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "POROS + kartu tokoh Ellen Langer (Harvard, 1978); data 60/93/94% kecil, 24/24/42% besar",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Banyak owner menaikkan harga diam-diam, atau cuma bilang \"karena kenaikan biaya\". Pembeli gak tahu biaya apa, naik berapa, dan apa yang tetap mereka dapat. Saya sering lihat ini di bisnis yang saya dampingi. Yang bikin pelanggan pergi jarang soal angkanya. Lebih sering karena mereka merasa gak diajak bicara.",
+        "txt": "Bukan angkanya. *Gak diajak bicara.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PEMETAAN + KESAKSIAN (perlu konfirmasi Aldy)",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi, sebelum naik harga, siapkan kalimatnya dulu. Sebut alasannya yang nyata, misalnya \"harga beras naik tiga ribu sekilo\", bukan sekadar \"biaya naik\". Lalu bilang apa yang tetap sama, biar mereka tahu gak ada yang dikurangi. Dan kabari seminggu sebelumnya. Jangan sampai mereka baru tahu waktu bayar.",
+        "txt": "Alasan nyata. Yang tetap sama. *Kabari duluan.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "SOLUSI mengalir: alasan nyata spesifik, yang tetap sama, kabari seminggu sebelum",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Kalau harga di bisnismu naik bulan depan, kertas mana yang mau kamu tempel? Kirim video ini ke orang yang biasa nulis pengumuman di bisnismu, biar kabar naik harganya diterima dengan baik.",
+        "txt": "Kertas mana *yang mau kamu tempel?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PENUTUP simbol kertas + CTA share",
+        "solusi": "",
+        "contoh": ""
+      }
+    ],
+    "prod": {},
+    "intro": {
+      "short": "Sebelumnya, kenalin. Saya Aldy Syahreza. Belasan tahun mendampingi lebih dari seratus brand lintas industri, membenahi bisnisnya secara tiga ratus enam puluh derajat, dari hulu sampai hilir.",
+      "pakai": "ucap-lengkap"
+    }
+  },
+  "sistem": {
+    "formula": "Tipe A: animasi penuh + voice over (Motion Kit Tinta & Kertas), TANPA talking head (keputusan Aldy 18 Nov, pengecualian aturan skill 'manusia di setiap reels' & 'motion <=30%')",
+    "tugas": "Share",
+    "set": "-",
+    "target_durasi": "±80 dtk (182 kata)",
+    "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
+    "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
+  },
+  "script": "Cara naikin harga, tanpa bikin pelanggan kabur. Bu Sari jualan nasi uduk di depan kompleks. Sudah lima tahun, harganya dua belas ribu. Awal tahun, harga beras naik. Bu Sari nempel kertas di gerobak: \"Mulai besok, harga lima belas ribu.\" Besoknya, antrean berkurang. Ada yang bisik-bisik, \"Mahal amat sekarang.\" Seminggu kemudian, Bu Sari ganti kertasnya. \"Harga beras naik tiga ribu sekilo. Porsi dan lauk tetap sama. Terima kasih sudah langganan lima tahun.\" Pelanggannya balik. Ada yang malah bilang, \"Wajar, Bu. Semua juga naik.\" Harganya sama. Yang beda, alasannya.\nDi dunia bisnis, ini ada namanya. The Because Effect. Ellen Langer, psikolog Harvard, mengujinya di antrean mesin fotokopi. Untuk permintaan kecil, kata \"karena\" saja sudah cukup. Tapi untuk permintaan besar, alasan asal-asalan gak membantu sama sekali. Yang berhasil cuma alasan yang nyata. Dan naik harga itu permintaan besar.\nBanyak owner menaikkan harga diam-diam, atau cuma bilang \"karena kenaikan biaya\". Pembeli gak tahu biaya apa, naik berapa, dan apa yang tetap mereka dapat. Saya sering lihat ini di bisnis yang saya dampingi. Yang bikin pelanggan pergi jarang soal angkanya. Lebih sering karena mereka merasa gak diajak bicara.\nJadi, sebelum naik harga, siapkan kalimatnya dulu. Sebut alasannya yang nyata, misalnya \"harga beras naik tiga ribu sekilo\", bukan sekadar \"biaya naik\". Lalu bilang apa yang tetap sama, biar mereka tahu gak ada yang dikurangi. Dan kabari seminggu sebelumnya. Jangan sampai mereka baru tahu waktu bayar.\nKalau harga di bisnismu naik bulan depan, kertas mana yang mau kamu tempel? Kirim video ini ke orang yang biasa nulis pengumuman di bisnismu, biar kabar naik harganya diterima dengan baik.",
+  "cta_keyword": ""
+}
