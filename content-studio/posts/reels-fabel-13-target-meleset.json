@@ -1,0 +1,83 @@
+{
+  "id": "reels-fabel-13-target-meleset",
+  "title": "Fabel Bisnis #13: Target 2027 meleset (Planning Fallacy)",
+  "format": "reels",
+  "stage": "naskah",
+  "dx": 6,
+  "job": "Follow",
+  "pillar": "Koneksi + Trust (analogi kehidupan sehari-hari)",
+  "hue": "terracotta",
+  "series": "Fabel Bisnis",
+  "caption": "Target yang ditulis pakai semangat hampir selalu meleset, yang ditulis dari angka tahun lalu lebih mungkin kecapai. Kirim ke partner atau tim yang lagi nyusun target bareng kamu.\n#TheBrandFixer #BrandingBisnis #PemilikBisnis",
+  "pinned": "Teori: Planning fallacy, Kahneman & Tversky (1979). Studi: Buehler, Griffin & Ross (1994), Journal of Personality and Social Psychology: mahasiswa memperkirakan skripsi selesai rata-rata 33,9 hari, kenyataannya 55,5 hari; sekitar 30% selesai sesuai perkiraan sendiri. Gedung Opera Sydney: mulai 1959, rencana selesai 1963, selesai 1973. Solusi mengikuti reference class forecasting (outside view): pakai data masa lalu sebagai titik awal.",
+  "story": "Poll: Target 2026 kamu kecapai berapa persen? Lebih dari 100% / 70-100% / Di bawah 70% / Gak pernah bikin target",
+  "reel": {
+    "v": 2,
+    "angle": "cermin",
+    "exec": "banding",
+    "coverH": "Target tahunan",
+    "coverHi": "hampir selalu meleset",
+    "beats": [
+      {
+        "say": "Mau tau gak, kenapa target tahunan hampir selalu meleset? Saya ceritain dulu, ya. Tiap akhir Desember, Pak Hadi duduk di warung kopinya sambil nulis target di buku. Tahun depan omzet naik dua kali lipat, cabang kedua buka bulan Maret. Desember berikutnya dia buka buku yang sama. Cabangnya belum jadi. Omzetnya naik dua puluh persen. Terus dia balik halaman dan nulis target baru, semangatnya persis kayak tahun lalu.",
+        "txt": "Kenapa target tahunan *hampir selalu meleset?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "TEACH HOOK + FABEL Pak Hadi menulis target di buku tiap Desember, setahun kemudian meleset, menulis lagi",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Kenapa bisa gitu? Di dunia bisnis ini ada namanya, Planning Fallacy. Daniel Kahneman, psikolog peraih Nobel, yang pertama ngenalin istilah ini. Kita bikin rencana pakai bayangan yang paling lancar, padahal di lapangan selalu ada aja yang nyangkut. Ada penelitian yang nyuruh mahasiswa nebak kapan skripsinya kelar. Rata-rata nebaknya tiga puluh empat hari, kenyataannya lima puluh enam hari, dan yang selesai sesuai tebakannya sendiri cuma sekitar tiga puluh persen. Gedung Opera Sydney malah lebih parah. Rencananya empat tahun, jadinya empat belas tahun.",
+        "txt": "34 hari *jadi 56 hari.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "POROS + kartu tokoh Daniel Kahneman (Nobel Ekonomi 2002; planning fallacy, Kahneman & Tversky 1979); data Buehler dkk. 1994; Opera Sydney 1959-1973",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Di bisnis yang saya dampingi, target yang paling sering meleset itu target yang ditulis pakai semangat, tanpa buka data sama sekali.",
+        "txt": "Ditulis pakai semangat, *tanpa buka data.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "KESAKSIAN (perlu konfirmasi Aldy)",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Jadi sebelum nulis target 2027, buka dulu angka 2026. Lihat berapa yang beneran kecapai, terus cek rencana mana yang molor dan kenapa. Target baru mulai dari angka itu. Abis itu kasih cadangan, misalnya waktunya ditambah separuh dan biayanya ditambah dua puluh persen, buat hal-hal yang sekarang belum kebayang. Pecah juga per tiga bulan. Kalau melenceng, kamu udah tahu dari Maret, gak nunggu Desember.",
+        "txt": "Mulai dari *angka tahun lalu.*",
+        "shot": "anim",
+        "dur": "",
+        "case": "SOLUSI: outside view (data 2026), cadangan waktu & biaya, target per kuartal",
+        "solusi": "",
+        "contoh": ""
+      },
+      {
+        "say": "Coba buka lagi target 2027 yang udah kamu tulis. Angkanya dari mana? Kirim video ini ke partner atau tim yang lagi nyusun target bareng kamu.",
+        "txt": "Angka targetmu *dari mana?*",
+        "shot": "anim",
+        "dur": "",
+        "case": "PENUTUP + CTA share",
+        "solusi": "",
+        "contoh": ""
+      }
+    ],
+    "prod": {},
+    "intro": {
+      "short": "Sebelumnya, kenalin. Saya Aldy Syahreza. Belasan tahun mendampingi lebih dari seratus brand lintas industri, membenahi bisnisnya secara tiga ratus enam puluh derajat, dari hulu sampai hilir.",
+      "pakai": "ucap-lengkap"
+    }
+  },
+  "sistem": {
+    "formula": "Tipe A: animasi penuh + voice over (Motion Kit Tinta & Kertas), TANPA talking head (keputusan Aldy 18 Nov, pengecualian aturan skill 'manusia di setiap reels' & 'motion <=30%')",
+    "tugas": "Share",
+    "set": "-",
+    "target_durasi": "±80 dtk (182 kata)",
+    "teks_frame1": "Makanannya enak. Yang diingat: tukang parkirnya.",
+    "asal": "Pola IHT dipakai: adegan sehari-hari -> twist -> kalimat besar -> putar ulang sebelum/sesudah. Isi baru, bukan materi klien."
+  },
+  "script": "Mau tau gak, kenapa target tahunan hampir selalu meleset? Saya ceritain dulu, ya. Tiap akhir Desember, Pak Hadi duduk di warung kopinya sambil nulis target di buku. Tahun depan omzet naik dua kali lipat, cabang kedua buka bulan Maret. Desember berikutnya dia buka buku yang sama. Cabangnya belum jadi. Omzetnya naik dua puluh persen. Terus dia balik halaman dan nulis target baru, semangatnya persis kayak tahun lalu.\nKenapa bisa gitu? Di dunia bisnis ini ada namanya, Planning Fallacy. Daniel Kahneman, psikolog peraih Nobel, yang pertama ngenalin istilah ini. Kita bikin rencana pakai bayangan yang paling lancar, padahal di lapangan selalu ada aja yang nyangkut. Ada penelitian yang nyuruh mahasiswa nebak kapan skripsinya kelar. Rata-rata nebaknya tiga puluh empat hari, kenyataannya lima puluh enam hari, dan yang selesai sesuai tebakannya sendiri cuma sekitar tiga puluh persen. Gedung Opera Sydney malah lebih parah. Rencananya empat tahun, jadinya empat belas tahun.\nDi bisnis yang saya dampingi, target yang paling sering meleset itu target yang ditulis pakai semangat, tanpa buka data sama sekali.\nJadi sebelum nulis target 2027, buka dulu angka 2026. Lihat berapa yang beneran kecapai, terus cek rencana mana yang molor dan kenapa. Target baru mulai dari angka itu. Abis itu kasih cadangan, misalnya waktunya ditambah separuh dan biayanya ditambah dua puluh persen, buat hal-hal yang sekarang belum kebayang. Pecah juga per tiga bulan. Kalau melenceng, kamu udah tahu dari Maret, gak nunggu Desember.\nCoba buka lagi target 2027 yang udah kamu tulis. Angkanya dari mana? Kirim video ini ke partner atau tim yang lagi nyusun target bareng kamu.",
+  "cta_keyword": ""
+}
