@@ -190,11 +190,21 @@ def align(segs, phr, tone, maxa=4, maxb=4):
     r0 = np.log(sum(syl) / sum(dur))
     INF = 1e18; dp = [[INF] * (m + 1) for _ in range(n + 1)]; bk = [[None] * (m + 1) for _ in range(n + 1)]
     dp[0][0] = 0
+    # VO_PIN="128.47=jadi sebelum;125.39=tanpa buka": paksa potongan yang mulai di detik itu = frasa berawalan itu (hasil ASR)
+    pins = []
+    for q in [q for q in os.environ.get('VO_PIN', '').split(';') if '=' in q]:
+        ts, pre = q.split('=', 1); si = min(range(n), key=lambda k: abs(segs[k][0] - float(ts)))
+        pj = [j for j in range(m) if phr[j]['text'].lower().startswith(pre.strip().lower())]
+        if len(pj) != 1: raise SystemExit('VO_PIN: frasa "%s" ditemukan %d kali' % (pre, len(pj)))
+        pins.append((si, pj[0]))
+    ok = lambda i, j: all((i < s and j <= q) or (i == s and j == q) or (i > s and j > q) for s, q in pins)
     for i in range(1, n + 1):
         for j in range(1, m + 1):
+            if not ok(i, j): continue
             for a in range(1, min(maxa, i) + 1):
                 for b in range(1, min(maxb, j) + 1):
                     if dp[i - a][j - b] >= INF: continue
+                    if any(i - a < s < i or j - b < q < j for s, q in pins): continue
                     d = sum(dur[i - a:i]); s_ = sum(syl[j - b:j])
                     gaps = [segs[k + 1][0] - segs[k][1] for k in range(i - a, i - 1)]
                     seg_pen = sum(0.15 * (1 + g / 0.3) for g in gaps)          # memecah satu frasa di jeda panjang itu mahal
